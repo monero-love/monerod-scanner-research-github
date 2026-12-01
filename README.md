@@ -10,6 +10,7 @@ This repository contains sanitized findings from passive IPv4 TCP research on Mo
 - [Daily aggregate findings, November 28](reports/daily-2026-11-28.md)
 - [Daily aggregate findings, November 29](reports/daily-2026-11-29.md)
 - [Daily aggregate findings, November 30](reports/daily-2026-11-30.md)
+- [Daily aggregate findings, December 1](reports/daily-2026-12-01.md)
 - [Study windows and aggregate findings](FINDINGS.md)
 - [Detailed findings through November 21, 2026](REPORT.md)
 - [Observed scanner patterns and overlaps](indicators/scanner-patterns.json)
