@@ -163,4 +163,4 @@ The cross-service correlation query timed out for the new interval. Updated over
 
 ## Later interactive experiment
 
-The separate [daily aggregate report for December 1](reports/daily-2026-12-01.md) updates the synthetic-wallet experiment. It does not extend this passive packet-study cutoff.
+The separate [daily aggregate report for December 2](reports/daily-2026-12-02.md) updates the synthetic-wallet experiment. It does not extend this passive packet-study cutoff.
